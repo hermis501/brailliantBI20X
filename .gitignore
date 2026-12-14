@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Build output (python build.py)
+dist/
+addon/doc/
+
+# Local reference material for development (kept on disk, not in git)
+reference/
+
+# Local Claude Code settings
+.claude/settings.local.json
